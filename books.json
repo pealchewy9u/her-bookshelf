@@ -402,6 +402,15 @@
         "Fiction"
       ],
       "detailsAt": "2026-12-01T18:14:11.438Z"
+    },
+    {
+      "id": "3806f6e3-2f41-46ae-ac9d-f7f81bd84af3",
+      "title": "My Friends",
+      "author": "Fredrik Backman, Neil Smith",
+      "isbn": "9781982112837",
+      "cover": "https://books.google.com/books/content?id=dezuEQAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api",
+      "read": false,
+      "addedAt": "2026-12-01T18:14:18.176Z"
     }
   ]
 }
