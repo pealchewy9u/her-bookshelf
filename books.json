@@ -538,6 +538,15 @@
         "Juvenile Nonfiction"
       ],
       "detailsAt": "2026-12-01T23:05:20.127Z"
+    },
+    {
+      "id": "921d079e-bea3-4f88-8186-27f08c1f08e7",
+      "title": "It Ends with Us",
+      "author": "Colleen Hoover",
+      "isbn": "9781668055960",
+      "cover": "https://covers.openlibrary.org/b/id/14652503-M.jpg",
+      "read": false,
+      "addedAt": "2026-12-01T23:05:41.061Z"
     }
   ]
 }
