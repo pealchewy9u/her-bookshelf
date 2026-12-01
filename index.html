@@ -112,6 +112,13 @@ html,body{height:100%}body{min-height:0;overflow:hidden}
 .cdeco{flex:none;font-size:30px;line-height:1;margin:0 4px 1px}
 .cbookend{flex:none;width:9px;height:62px;background:#3a3326;border-radius:2px 2px 0 0;margin:0 3px}
 .cempty{align-self:center;margin:0 auto;color:#8a7d64;font:italic 14px Georgia,serif;text-align:center;padding:0 10px}
+
+.cdec{flex:none;display:block;margin:0 3px;filter:drop-shadow(1px 2px 2px rgba(40,30,20,.25))}
+.chang-wrap{position:absolute;top:0;left:4px;z-index:2;pointer-events:none;line-height:0}
+.chang-wrap.right{left:auto;right:2px;transform:scaleX(-1)}
+.chang{display:block}
+.cshelf.hang-r{padding-right:66px}.cshelf.hang-l{padding-left:66px}
+.chang{width:64px;height:auto}
 </style></head><body>
 <main class="wrap app"><header class="hdr"><div class="brand" aria-hidden="true">📚</div><h1>Her Bookshelf</h1><span class="spacer"></span><span id="syncStatus" class="status">Loading…</span><button class="iconbtn" id="refreshButton" aria-label="Refresh from GitHub" title="Refresh">↻</button><button class="iconbtn" id="settingsButton" aria-label="Settings" title="Settings">⚙</button></header>
 <div class="bar"><input id="search" type="search" placeholder="Search title, author, ISBN" autocomplete="off" aria-label="Search books"><button class="iconbtn" id="addButton" aria-label="Add a book by hand" title="Add by hand">＋</button><button class="btn small" id="bulkScanButton">▦ Scan</button></div>
@@ -195,22 +202,39 @@ const needsDetails=b=>(!goodDesc(b.description)||!isRealCover(b.cover))&&(!b.det
 // Quietly fills in covers and details for books that don't have them, one at a time.
 let backfilling=false;async function backfill(){if(backfilling||!navigator.onLine)return;backfilling=true;try{let n=0;for(const b of [...books]){if(n>=15)break;if(!books.some(x=>x.id===b.id)||!needsDetails(b)||enriching.has(b.id))continue;n++;await enrich(b.id);await new Promise(r=>setTimeout(r,1500))}}finally{backfilling=false}}
 /* Bookcase: unread books on the top shelves, read books at the bottom, arranged like a decorated home shelf */
-const CASE_T=[['stack2','run','face','run','lean'],['face','run','plant','run'],['run','stack3','run','bookend'],['run','face','run','plant']];
-const CASE_FIX={face:94,stack2:104,stack3:104,plant:40,bookend:15,lean:44};
+/* Shelf decorations, drawn as small SVGs so they scale with the books */
+const DECOR={
+ snake:'<svg class="cdec" width="58" height="104" viewBox="0 0 58 104" aria-hidden="true"><path d="M29 62C27 44 22 26 24 6c5 16 8 36 7 56z" fill="#4c7a48"/><path d="M29 62C26 46 14 32 9 16c10 10 18 26 22 46z" fill="#5f8f52"/><path d="M30 62c2-18 10-34 20-44-4 14-10 30-15 44z" fill="#3f6b3e"/><path d="M28 62c-3-12-12-20-20-24 9 2 17 10 22 24z" fill="#6f9e5c"/><path d="M31 62c4-14 12-22 20-26-7 6-12 14-15 26z" fill="#5a8a4e"/><path d="M24 6c1 18 4 38 7 56" stroke="#c9c27a" stroke-width=".8" fill="none" opacity=".7"/><rect x="8" y="58" width="42" height="9" rx="2" fill="#cf7a4e"/><path d="M11 66h36l-4 36H15z" fill="#b8613b"/><path d="M14 72h30" stroke="#a2522f" stroke-width="1.2"/></svg>',
+ pothos:'<svg class="cdec" width="64" height="96" viewBox="0 0 64 96" aria-hidden="true"><g fill="#5c9150"><ellipse cx="20" cy="40" rx="9" ry="6" transform="rotate(-30 20 40)"/><ellipse cx="44" cy="38" rx="9" ry="6" transform="rotate(30 44 38)"/><ellipse cx="32" cy="28" rx="8" ry="6"/><ellipse cx="14" cy="54" rx="8" ry="5" transform="rotate(-15 14 54)"/></g><g fill="#7bb065"><ellipse cx="26" cy="34" rx="8" ry="5.5" transform="rotate(-20 26 34)"/><ellipse cx="40" cy="47" rx="8" ry="5.5" transform="rotate(25 40 47)"/><ellipse cx="50" cy="56" rx="7" ry="5" transform="rotate(35 50 56)"/></g><path d="M50 58c4 8 6 16 4 26" stroke="#5c9150" stroke-width="1.5" fill="none"/><ellipse cx="55" cy="72" rx="5" ry="3.5" fill="#7bb065" transform="rotate(70 55 72)"/><ellipse cx="54" cy="84" rx="4.5" ry="3" fill="#5c9150" transform="rotate(80 54 84)"/><path d="M12 58h40c0 18-6 36-20 36S12 76 12 58z" fill="#ece5d6"/><path d="M14 66h36" stroke="#5e7f8a" stroke-width="2.5"/><path d="M17 74h30" stroke="#5e7f8a" stroke-width="1.2"/></svg>',
+ succulent:'<svg class="cdec" width="46" height="62" viewBox="0 0 46 62" aria-hidden="true"><g fill="#8fb08a"><path d="M23 34c-6-6-6-14 0-20 6 6 6 14 0 20z"/><path d="M23 34c-9-1-15-7-16-15 8 1 14 7 16 15z"/><path d="M23 34c9-1 15-7 16-15-8 1-14 7-16 15z"/></g><g fill="#a9c6a0"><path d="M23 36c-8 2-15-1-19-7 8-1 15 2 19 7z"/><path d="M23 36c8 2 15-1 19-7-8-1-15 2-19 7z"/></g><path d="M6 36h34l-3 24H9z" fill="#d9a46b"/><path d="M5 34h36v5H5z" fill="#e3b47c"/></svg>',
+ arch:'<svg class="cdec" width="26" height="74" viewBox="0 0 26 74" aria-hidden="true"><path d="M3 72V16a10 10 0 0 1 20 0v56z" fill="#c9a24a"/><path d="M19 72V16a6 6 0 0 0-1.5-4" stroke="#a6822f" stroke-width="3" fill="none"/><path d="M7 70V18" stroke="#e6c873" stroke-width="1.5"/><rect x="0" y="68" width="26" height="6" rx="1.5" fill="#8f6e26"/></svg>',
+ marble:'<svg class="cdec" width="30" height="60" viewBox="0 0 30 60" aria-hidden="true"><path d="M3 60V30a12 12 0 0 1 24 0v30z" fill="#ebe6dd"/><path d="M8 24c5 4 4 12 10 16s3 12 6 18M6 44c4-2 7 0 9 4" stroke="#b7b0a4" stroke-width=".9" fill="none"/><path d="M27 30v30" stroke="#cfc8bb" stroke-width="3"/></svg>',
+ vase:'<svg class="cdec" width="40" height="100" viewBox="0 0 40 100" aria-hidden="true"><path d="M20 58V12M20 58C17 40 10 30 6 22M20 58c3-16 9-26 14-32" stroke="#6b7d4a" stroke-width="1.3" fill="none"/><g fill="#d9c27a"><circle cx="20" cy="10" r="3.5"/><circle cx="6" cy="20" r="3"/><circle cx="34" cy="24" r="3"/></g><g fill="#e8dcae"><circle cx="16" cy="16" r="2.2"/><circle cx="26" cy="20" r="2.2"/><circle cx="10" cy="30" r="2"/></g><path d="M14 56h12c0 6 6 10 6 22s-5 20-12 20-12-8-12-20 6-16 6-22z" fill="#3f5a6e"/><path d="M12 72c5 2 11 2 16 0" stroke="#5f7b90" stroke-width="2" fill="none"/></svg>'
+};
+const PLANTS=['snake','pothos','vase','succulent'],ENDS=['arch','marble'];
+// Trailing pothos hanging over the front of the shelf above.
+const HANG='<svg class="chang" width="86" height="118" viewBox="0 0 86 118" aria-hidden="true"><path d="M8 0c4 28-2 52 6 80M30 0c-3 22 6 40 2 66M52 0c4 30 12 52 6 92M70 0c-2 18 4 30 0 44" stroke="#4f7d45" stroke-width="1.4" fill="none"/><g fill="#5c9150"><ellipse cx="9" cy="18" rx="6" ry="4" transform="rotate(-50 9 18)"/><ellipse cx="11" cy="44" rx="6" ry="4" transform="rotate(40 11 44)"/><ellipse cx="13" cy="70" rx="6" ry="4" transform="rotate(-35 13 70)"/><ellipse cx="31" cy="30" rx="6" ry="4" transform="rotate(45 31 30)"/><ellipse cx="55" cy="22" rx="6" ry="4" transform="rotate(-40 55 22)"/><ellipse cx="60" cy="52" rx="6" ry="4" transform="rotate(35 60 52)"/><ellipse cx="60" cy="84" rx="6" ry="4" transform="rotate(-30 60 84)"/><ellipse cx="70" cy="26" rx="5.5" ry="3.8" transform="rotate(50 70 26)"/></g><g fill="#7bb065"><ellipse cx="7" cy="31" rx="5.5" ry="3.6" transform="rotate(30 7 31)"/><ellipse cx="15" cy="58" rx="5.5" ry="3.6" transform="rotate(-40 15 58)"/><ellipse cx="13" cy="82" rx="5" ry="3.4" transform="rotate(60 13 82)"/><ellipse cx="30" cy="48" rx="5.5" ry="3.6" transform="rotate(-35 30 48)"/><ellipse cx="33" cy="64" rx="5" ry="3.4" transform="rotate(50 33 64)"/><ellipse cx="53" cy="38" rx="5.5" ry="3.6" transform="rotate(40 53 38)"/><ellipse cx="62" cy="70" rx="5.5" ry="3.6" transform="rotate(-50 62 70)"/><ellipse cx="57" cy="94" rx="5" ry="3.4" transform="rotate(45 57 94)"/><ellipse cx="71" cy="42" rx="5" ry="3.4" transform="rotate(-30 71 42)"/></g></svg>';
+const CASE_T=[['stack2','run','face','run','plant'],['face','run','plant','run'],['run','stack3','run','bookend'],['plant','run','face','run','lean']];
+const CASE_FIX={face:94,stack2:104,stack3:104,plant:68,bookend:32,lean:44};
 const caseCount=k=>k==='face'||k==='lean'?1:k==='stack2'?2:k==='stack3'?3:0;
 function caseColor(b){return PH_COLORS[hashStr(b.title)%PH_COLORS.length]}
 function caseLabel(b){return escapeHtml(b.title+(b.author?' by '+b.author:'')+(b.read?', read':''))}
 function caseSpine(b,lean,dim){const k=hashStr(b.title);const sur=String(b.author||'').split(',')[0].trim().split(' ').pop();return '<button class="cb sp'+(lean?' lean':'')+(dim?' dim':'')+'" data-view="'+escapeHtml(b.id)+'" aria-label="'+caseLabel(b)+'" style="background:'+caseColor(b)+';height:'+(108+k%40)+'px"><span>'+escapeHtml(b.title)+'</span>'+(b.title.length>15||!sur?'':'<i>'+escapeHtml(sur)+'</i>')+'</button>'}
 function caseFace(b,dim){return '<button class="cb face'+(dim?' dim':'')+'" data-view="'+escapeHtml(b.id)+'" aria-label="'+caseLabel(b)+'">'+coverHtml(b)+'</button>'}
 function caseStack(list,dims){return '<div class="cstack">'+list.map((b,i)=>'<button class="cb flat'+(dims[i]?' dim':'')+'" data-view="'+escapeHtml(b.id)+'" aria-label="'+caseLabel(b)+'" style="background:'+caseColor(b)+';width:'+(Math.min(96,58+b.title.length*2)-i*4)+'px">'+escapeHtml(b.title)+'</button>').join('')+'</div>'}
-function caseShelves(list,minShelves,t0,W,dim){
- const cap=t=>{const fixed=t.reduce((a,k)=>a+(CASE_FIX[k]||0),0),runs=t.filter(k=>k==='run').length;return {runs,per:Math.max(1,Math.floor((W-fixed)/runs/34))}};
- const full=t=>{const c=cap(t);return c.runs*c.per+t.reduce((a,k)=>a+caseCount(k),0)};
- let need=0,left=list.length;while(left>0){left-=full(CASE_T[(t0+need)%CASE_T.length]);need++}
- const n=Math.max(minShelves,need),per=Math.ceil(list.length/n)||0,shelves=[];let i=0;
- for(let sh=0;sh<n;sh++){const t=CASE_T[(t0+sh)%CASE_T.length],c=cap(t),end=Math.min(list.length,i+per);let out='';
+const hasHang=n=>n%3===1;
+function caseShelves(list,minShelves,t0,W0,dim,first=0){
+ const width=sh=>W0-(hasHang(first+sh)?62:0);
+ const tpl=sh=>hasHang(first+sh)?['run','face','run','lean']:CASE_T[(t0+sh)%CASE_T.length];
+ const cap=(t,W)=>{const fixed=t.reduce((a,k)=>a+(CASE_FIX[k]||0),0),runs=t.filter(k=>k==='run').length;return {runs,per:Math.max(1,Math.floor((W-fixed)/runs/31))}};
+ const full=sh=>{const t=tpl(sh),c=cap(t,width(sh));return c.runs*c.per+t.reduce((a,k)=>a+caseCount(k),0)};
+ // Spread books evenly over enough shelves, never more than a shelf can hold.
+ let n=Math.max(1,minShelves),quotas;
+ for(;;){quotas=[];let rem=list.length;for(let sh=0;sh<n;sh++){const q=Math.min(full(sh),Math.ceil(rem/(n-sh)));quotas.push(q);rem-=q}if(rem<=0)break;n++}
+ const shelves=[];let i=0;
+ for(let sh=0;sh<n;sh++){const t=tpl(sh),c=cap(t,width(sh)),end=Math.min(list.length,i+quotas[sh]);let out='';
   let spLeft=Math.max(0,(end-i)-t.reduce((a,k)=>a+caseCount(k),0)),runLeft=c.runs;
-  for(const k of t){if(k==='plant'){out+='<span class="cdeco" aria-hidden="true">🪴</span>';continue}if(k==='bookend'){out+='<span class="cbookend" aria-hidden="true"></span>';continue}if(i>=end)continue;
+  for(const k of t){if(k==='plant'){out+=DECOR[PLANTS[(first+sh)%PLANTS.length]];continue}if(k==='bookend'){out+=DECOR[ENDS[(first+sh+1)%ENDS.length]];continue}if(i>=end)continue;
    if(k==='face'){out+=caseFace(list[i],dim(list[i]));i++}
    else if(k==='lean'){out+=caseSpine(list[i],true,dim(list[i]));i++}
    else if(k==='stack2'||k==='stack3'){const m=Math.min(k==='stack2'?2:3,end-i);if(m>=2){const part=list.slice(i,i+m);out+=caseStack(part,part.map(dim));i+=m}}
@@ -223,10 +247,10 @@ function renderBookcase(q){const wall=$('caseWall');const W=Math.max(260,(wall.c
  const unread=books.filter(b=>!b.read).sort(order),read=books.filter(b=>b.read).sort(order);
  const dim=b=>!!q&&!norm([b.title,b.author,b.isbn].join(' ')).includes(q);
  galleryList=[...(filter==='read'?[]:unread),...(filter==='unread'?[]:read)];
- const shelf=(inner,plate,empty)=>'<div class="cshelf">'+(inner||'<span class="cempty">'+empty+'</span><span class="cdeco" aria-hidden="true">🪴</span>')+'</div><div class="cboard">'+(plate?'<span class="cplate">READ</span>':'')+'</div>';
+ let shelfNo=0;const shelf=(inner,plate,empty)=>{const n=shelfNo++;const hang=hasHang(n)?'<span class="chang-wrap'+(n%2?' right':'')+'">'+HANG+'</span>':'';return '<div class="cshelf'+(hang?(n%2?' hang-r':' hang-l'):'')+'">'+hang+(inner||'<span class="cempty">'+empty+'</span>'+DECOR.pothos)+'</div><div class="cboard">'+(plate?'<span class="cplate">READ</span>':'')+'</div>'};
  let html='';
- if(filter!=='read')html+=caseShelves(unread,books.length?3:1,0,W,dim).map((x,i)=>shelf(x,false,i===0?(books.length?'Everything here has been read!':'Scan a few books and they’ll stand here.'):'')).join('');
- if(filter!=='unread')html+=caseShelves(read,1,2,W,dim).map((x,i)=>shelf(x,true,i===0?'Finished books land here.':'')).join('');
+ const up=filter!=='read'?caseShelves(unread,books.length?3:1,0,W,dim,0):[];if(filter!=='read')html+=up.map((x,i)=>shelf(x,false,i===0?(books.length?'Everything here has been read!':'Scan a few books and they’ll stand here.'):'')).join('');
+ if(filter!=='unread')html+=caseShelves(read,1,2,W,dim,up.length).map((x,i)=>shelf(x,true,i===0?'Finished books land here.':'')).join('');
  wall.innerHTML=html}
 function stepBook(d){const i=galleryList.findIndex(x=>x.id===gallerySelectedId);if(i>=0&&galleryList[i+d])showBook(galleryList[i+d].id)}
 function openModal(id){$(id).classList.add('open');if(id==='bookModal')setTimeout(()=>$('isbn').focus(),30)}function closeModal(id){$(id).classList.remove('open');if(id==='bookModal')stopScanner();if(id==='scanModal'){stopBulk?.();stopBulk=null}}
