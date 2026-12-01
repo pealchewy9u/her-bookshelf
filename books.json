@@ -288,6 +288,15 @@
         "Fiction"
       ],
       "detailsAt": "2026-12-01T17:15:58.122Z"
+    },
+    {
+      "id": "aa1dee3e-bce1-4cdb-ab49-b7e8cb5fed3f",
+      "title": "Holly",
+      "author": "Stephen King",
+      "isbn": "9781668014943",
+      "cover": "https://covers.openlibrary.org/b/id/15283145-M.jpg",
+      "read": false,
+      "addedAt": "2026-12-01T17:16:08.625Z"
     }
   ]
 }
