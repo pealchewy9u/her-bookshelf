@@ -361,13 +361,13 @@
       "cover": "https://covers.openlibrary.org/b/id/14348537-M.jpg",
       "read": false,
       "addedAt": "2026-12-01T17:16:59.966Z",
+      "description": "Pride and Prejudice is an 1813 novel of manners written by Jane Austen. The novel follows the character development of Elizabeth Bennet, the dynamic protagonist of the book who learns about the repercussions of hasty judgments and comes to appreciate the difference between superficial goodness and actual goodness.\n\nMr. Bennet, owner of the Longbourn estate in Hertfordshire, has five daughters, but his property is entailed and can only be passed to a male heir. His wife also lacks an inheritance, so his family faces becoming very poor upon his death. Thus, it is imperative that at least one of the girls marry well to support the others, which is a motivation that drives the plot.",
       "pages": 351,
       "published": "2022",
       "categories": [
         "Courtship"
       ],
       "detailsAt": "2026-12-01T20:45:05.340Z",
-      "description": "Pride and Prejudice is an 1813 novel of manners written by Jane Austen. The novel follows the character development of Elizabeth Bennet, the dynamic protagonist of the book who learns about the repercussions of hasty judgments and comes to appreciate the difference between superficial goodness and actual goodness.\n\nMr. Bennet, owner of the Longbourn estate in Hertfordshire, has five daughters, but his property is entailed and can only be passed to a male heir. His wife also lacks an inheritance, so his family faces becoming very poor upon his death. Thus, it is imperative that at least one of the girls marry well to support the others, which is a motivation that drives the plot.",
       "detailsV": 2
     },
     {
@@ -502,6 +502,15 @@
         "Fiction"
       ],
       "detailsAt": "2026-12-01T18:14:56.749Z"
+    },
+    {
+      "id": "ef80c379-64f7-4a25-be24-b84518281b0e",
+      "title": "I Am the Messenger",
+      "author": "Markus Zusak",
+      "isbn": "9780375836671",
+      "cover": "https://covers.openlibrary.org/b/id/15267671-M.jpg",
+      "read": false,
+      "addedAt": "2026-12-01T23:05:05.968Z"
     }
   ]
 }
