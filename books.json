@@ -574,6 +574,15 @@
         "Fiction"
       ],
       "detailsAt": "2026-12-01T23:05:59.920Z"
+    },
+    {
+      "id": "cb4a0f92-0278-46ba-b013-8bc220096d1b",
+      "title": "Bridge of Clay",
+      "author": "Markus Zusak",
+      "isbn": "9780375845604",
+      "cover": "https://covers.openlibrary.org/b/id/14826891-M.jpg",
+      "read": false,
+      "addedAt": "2026-12-01T23:06:26.456Z"
     }
   ]
 }
