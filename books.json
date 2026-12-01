@@ -520,6 +520,15 @@
         "Young Adult Fiction"
       ],
       "detailsAt": "2026-12-01T23:05:06.221Z"
+    },
+    {
+      "id": "5466e0c2-f296-444a-8970-3ee83a3b7c92",
+      "title": "The Book Thief",
+      "author": "Markus Zusak",
+      "isbn": "9781862302914",
+      "cover": "https://covers.openlibrary.org/b/id/15266745-M.jpg",
+      "read": false,
+      "addedAt": "2026-12-01T23:05:19.872Z"
     }
   ]
 }
