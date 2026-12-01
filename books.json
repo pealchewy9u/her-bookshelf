@@ -369,6 +369,15 @@
         "Fiction"
       ],
       "detailsAt": "2026-12-01T17:22:56.589Z"
+    },
+    {
+      "id": "2b9dce97-1d11-48b2-9431-442cf0a75b33",
+      "title": "The Age of Innocence",
+      "author": "Edith Wharton",
+      "isbn": "9781917349000",
+      "cover": "",
+      "read": false,
+      "addedAt": "2026-12-01T17:24:15.832Z"
     }
   ]
 }
