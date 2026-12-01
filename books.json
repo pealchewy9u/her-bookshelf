@@ -53,6 +53,15 @@
       "cover": "https://covers.openlibrary.org/b/id/10518279-M.jpg",
       "read": false,
       "addedAt": "2026-12-01T16:38:27.744Z"
+    },
+    {
+      "id": "379461c0-1170-480e-b650-9ec1e4eaead8",
+      "title": "Be Ready When the Luck Happens",
+      "author": "Ina Garten",
+      "isbn": "9780593800027",
+      "cover": "https://books.google.com/books/content?id=SiS4EQAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api",
+      "read": false,
+      "addedAt": "2026-12-01T16:38:38.365Z"
     }
   ]
 }
