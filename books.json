@@ -165,6 +165,15 @@
         "Fiction"
       ],
       "detailsAt": "2026-12-01T17:06:30.500Z"
+    },
+    {
+      "id": "7b2d5d7b-4732-4070-b998-24e2b10d7d47",
+      "title": "The Five-Star Weekend",
+      "author": "Elin Hilderbrand",
+      "isbn": "9780316614382",
+      "cover": "https://books.google.com/books/content?id=UPn50QEACAAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api",
+      "read": false,
+      "addedAt": "2026-12-01T17:06:51.295Z"
     }
   ]
 }
