@@ -452,6 +452,15 @@
         "Fiction"
       ],
       "detailsAt": "2026-12-01T18:14:35.761Z"
+    },
+    {
+      "id": "ac59af86-3382-411a-a1f4-9c6037c8dc6b",
+      "title": "A Thousand Splendid Suns",
+      "author": "Khaled Hosseini",
+      "isbn": "9781594483851",
+      "cover": "https://covers.openlibrary.org/b/id/8579794-M.jpg",
+      "read": false,
+      "addedAt": "2026-12-01T18:14:44.261Z"
     }
   ]
 }
