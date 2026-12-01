@@ -556,6 +556,15 @@
         "Fiction"
       ],
       "detailsAt": "2026-12-01T23:05:41.426Z"
+    },
+    {
+      "id": "665c4ce3-d955-43c4-9647-82738c5b2adf",
+      "title": "Origin",
+      "author": "Dan Brown",
+      "isbn": "9780525563693",
+      "cover": "https://covers.openlibrary.org/b/id/14650528-M.jpg",
+      "read": false,
+      "addedAt": "2026-12-01T23:05:59.628Z"
     }
   ]
 }
