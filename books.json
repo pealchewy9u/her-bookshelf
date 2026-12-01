@@ -251,7 +251,9 @@
       "isbn": "9789356291140",
       "cover": "https://covers.openlibrary.org/b/isbn/9789356291140-M.jpg",
       "read": false,
-      "addedAt": "2026-12-01T17:11:27.299Z"
+      "addedAt": "2026-12-01T17:11:27.299Z",
+      "published": "2022",
+      "detailsAt": "2026-12-01T17:11:28.391Z"
     }
   ]
 }
