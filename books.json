@@ -386,6 +386,15 @@
         "Fiction"
       ],
       "detailsAt": "2026-12-01T17:24:16.707Z"
+    },
+    {
+      "id": "c8e5c67e-b4df-48a7-abf1-326592d7b4ba",
+      "title": "Brain Damage",
+      "author": "Freida McFadden",
+      "isbn": "9781464249617",
+      "cover": "https://books.google.com/books/content?id=kUXi0QEACAAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api",
+      "read": false,
+      "addedAt": "2026-12-01T18:14:11.013Z"
     }
   ]
 }
