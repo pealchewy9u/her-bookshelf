@@ -26,6 +26,15 @@
       "cover": "https://books.google.com/books/content?id=Holf0QEACAAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api",
       "read": false,
       "addedAt": "2026-12-01T16:37:46.410Z"
+    },
+    {
+      "id": "6516fcc1-fc42-4e35-9cdb-5a05c999856a",
+      "title": "You Belong Here",
+      "author": "Megan Miranda",
+      "isbn": "9781668080986",
+      "cover": "https://books.google.com/books/content?id=EcnOEQAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api",
+      "read": false,
+      "addedAt": "2026-12-01T16:38:01.154Z"
     }
   ]
 }
