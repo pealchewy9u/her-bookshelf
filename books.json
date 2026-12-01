@@ -17,6 +17,15 @@
       "cover": "https://books.google.com/books/content?id=vW_8EAAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api",
       "read": false,
       "addedAt": "2026-12-01T16:37:38.526Z"
+    },
+    {
+      "id": "d3d3a4e7-3522-422f-81ef-368b95dfa3b7",
+      "title": "Want to Know a Secret",
+      "author": "Freida McFadden",
+      "isbn": "9781464249600",
+      "cover": "https://books.google.com/books/content?id=Holf0QEACAAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api",
+      "read": false,
+      "addedAt": "2026-12-01T16:37:46.410Z"
     }
   ]
 }
