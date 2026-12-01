@@ -1,5 +1,40 @@
-const CACHE='her-bookshelf-v2';
-const SHELL=['./','./index.html','./manifest.json','./books.json','./icons/icon-192.png','./icons/icon-512.png','./icons/apple-touch-icon.png'];
-self.addEventListener('install',e=>{e.waitUntil(caches.open(CACHE).then(c=>c.addAll(SHELL)).then(()=>self.skipWaiting()))});
-self.addEventListener('activate',e=>{e.waitUntil(Promise.all([caches.keys().then(keys=>Promise.all(keys.filter(k=>k.startsWith('her-bookshelf-')&&k!==CACHE).map(k=>caches.delete(k)))),self.clients.claim()]))});
-self.addEventListener('fetch',e=>{const req=e.request;if(req.method!=='GET')return;const url=new URL(req.url);if(url.origin===self.location.origin){if(url.pathname.endsWith('/index.html')||url.pathname===new URL('./',self.location).pathname){e.respondWith(fetch(req).then(async r=>{if(r.ok){const cache=await caches.open(CACHE);await cache.put(req,r.clone())}return r}).catch(()=>caches.match(req).then(r=>r||caches.match('./index.html'))));return}e.respondWith(caches.match(req).then(r=>r||fetch(req).then(async response=>{if(response.ok){const c=await caches.open(CACHE);await c.put(req,response.clone())}return response})));return}if((url.hostname==='covers.openlibrary.org'||url.hostname==='images-na.ssl-images-amazon.com')&&req.destination==='image'){e.respondWith(caches.match(req).then(r=>r||fetch(req).then(async response=>{if(response.ok||response.type==='opaque'){const c=await caches.open(CACHE);await c.put(req,response.clone())}return response})));}});
+// Her Bookshelf service worker: always fetch the latest app and books.json when online,
+// fall back to the saved copy offline. Never touches book lookups or GitHub requests.
+const CACHE = 'her-bookshelf-v5';
+self.addEventListener('install', e => {
+  self.skipWaiting();
+  e.waitUntil(caches.open(CACHE).then(c => c.addAll(['./', './index.html'])).catch(() => {}));
+});
+self.addEventListener('activate', e => {
+  e.waitUntil((async () => {
+    for (const k of await caches.keys()) if (k !== CACHE) await caches.delete(k);
+    await self.clients.claim();
+  })());
+});
+self.addEventListener('fetch', e => {
+  const req = e.request;
+  if (req.method !== 'GET') return;
+  const url = new URL(req.url);
+  if (url.origin === location.origin) {
+    e.respondWith((async () => {
+      try {
+        const res = await fetch(req, { cache: 'no-store' });
+        if (res.ok) { const c = await caches.open(CACHE); await c.put(url.pathname, res.clone()); }
+        return res;
+      } catch {
+        return (await caches.match(url.pathname)) || (req.mode === 'navigate' ? await caches.match('./index.html') : null) || Response.error();
+      }
+    })());
+    return;
+  }
+  // Cache book covers so they show offline; leave every other outside request alone.
+  if (req.destination === 'image' && /(openlibrary\.org|googleusercontent\.com|books\.google\.com)$/.test(url.hostname)) {
+    e.respondWith((async () => {
+      const c = await caches.open(CACHE);
+      const hit = await c.match(req);
+      if (hit) return hit;
+      try { const res = await fetch(req); if (res.ok || res.type === 'opaque') c.put(req, res.clone()); return res; }
+      catch { return Response.error(); }
+    })());
+  }
+});
