@@ -42,14 +42,14 @@
       "cover": "https://books.google.com/books/content?id=Holf0QEACAAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api",
       "read": false,
       "addedAt": "2026-12-01T16:37:46.410Z",
+      "description": "**Everyone has secrets.**\n\nYouTube baking sensation April Masterson knows the secret to the perfect gooey brownies. Or how to make key lime squares that will melt in your mouth. But if you keep watching her offline, you may find out some other secrets about April. **Secrets she’d rather you didn’t know**.\n\nLike where did her son go when he snuck out of the house? What was she doing with the local soccer coach behind fogged windows?\n\n**And what’s buried in her backyard?**\n\nEveryone has secrets. Some are worse than others.\n\nApril’s secrets are enough to destroy her.\n\n**I’ll make sure of that.**",
+      "pages": 397,
       "published": "2026-03-03",
       "publisher": "Poisoned Pen Press",
       "categories": [
         "Fiction"
       ],
       "detailsAt": "2026-12-01T20:44:54.552Z",
-      "pages": 397,
-      "description": "**Everyone has secrets.**\n\nYouTube baking sensation April Masterson knows the secret to the perfect gooey brownies. Or how to make key lime squares that will melt in your mouth. But if you keep watching her offline, you may find out some other secrets about April. **Secrets she’d rather you didn’t know**.\n\nLike where did her son go when he snuck out of the house? What was she doing with the local soccer coach behind fogged windows?\n\n**And what’s buried in her backyard?**\n\nEveryone has secrets. Some are worse than others.\n\nApril’s secrets are enough to destroy her.\n\n**I’ll make sure of that.**",
       "detailsV": 2
     },
     {
@@ -244,16 +244,16 @@
       "cover": "https://covers.openlibrary.org/b/id/9637345-M.jpg",
       "read": false,
       "addedAt": "2026-12-01T17:11:08.421Z",
+      "description": "\"Zara and I broke up four years ago. She moved on in life. I didn't. I drank every night to forget her. I called, messaged, and stalked her on social media. She just ignored me. However, that night, on the eve of her birthday, Zara messaged me. She called me over, like old times, to her hostel room 105. I shouldn't have gone, but I did ... and my life changed forever. This is not a love story. It is an unlove story.\"--Page 4 of cover.",
       "pages": 336,
       "published": "2022",
-      "detailsAt": "2026-12-01T20:44:57.095Z",
-      "description": "\"Zara and I broke up four years ago. She moved on in life. I didn't. I drank every night to forget her. I called, messaged, and stalked her on social media. She just ignored me. However, that night, on the eve of her birthday, Zara messaged me. She called me over, like old times, to her hostel room 105. I shouldn't have gone, but I did ... and my life changed forever. This is not a love story. It is an unlove story.\"--Page 4 of cover.",
-      "detailsV": 2,
       "categories": [
         "India, fiction",
         "Fiction, suspense",
         "Fiction, thrillers, general"
-      ]
+      ],
+      "detailsAt": "2026-12-01T20:44:57.095Z",
+      "detailsV": 2
     },
     {
       "id": "6247a7f9-ba13-43cb-aeff-b9ef2542aeee",
@@ -280,9 +280,14 @@
       "cover": "https://covers.openlibrary.org/b/id/12239364-M.jpg",
       "read": false,
       "addedAt": "2026-12-01T17:12:44.885Z",
+      "description": "**12-year-old Siya has been missing nine months. It’s a cold case, but Keshav wants to help her mother, Alia, who refuses to give up. Welcome to 400 Days—a mystery and romance story like no other.**\n\n‘My daughter Siya was kidnapped. Nine months ago,’ Alia said.\n\nThe police had given up. They called it a cold case. Even the rest of her family had stopped searching.\n\nAlia wouldn’t stop looking, though. She wanted to know if I could help her.\n\nHi, I am Keshav Rajpurohit and I am a disappointment to everyone around me. I live with my parents, who keep telling me how I should a) get married, b) focus on my IPS exams, c) meet more people and d) close my detective agency.\n\nBut Alia Arora, neighbour and ex-model, wanted my help. And I couldn’t take my eyes off her face … I mean, her case.\n\nWelcome to 400 Days. A mystery and romance story like none other. An unputdownable tale of suspense, human relationships, love, friendship, the crazy world we live in and, above all, a mother’s determination to never give up.\n\nFrom India’s highest-selling author comes a page-turner that will not only keep you glued to the story but also touch you deeply.",
       "pages": 352,
       "published": "2022",
-      "detailsAt": "2026-12-01T17:20:44.126Z"
+      "categories": [
+        "English literature"
+      ],
+      "detailsAt": "2026-12-01T20:44:59.983Z",
+      "detailsV": 2
     },
     {
       "id": "ee3b46d5-43a2-4a0e-9b74-5227669f0d0f",
