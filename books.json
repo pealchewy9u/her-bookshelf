@@ -1,5 +1,13 @@
 {
   "books": [
-    
+    {
+      "id": "0228781d-f9ce-4e9c-bdd0-d11c59b91d64",
+      "title": "Great Big Beautiful Life: Reese's Book Club",
+      "author": "Emily Henry",
+      "isbn": "9780593441237",
+      "cover": "https://books.google.com/books/content?id=KeyzEQAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api",
+      "read": false,
+      "addedAt": "2026-12-01T16:30:03.865Z"
+    }
   ]
 }
