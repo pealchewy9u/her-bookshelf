@@ -243,6 +243,15 @@
       "addedAt": "2026-12-01T17:11:08.421Z",
       "published": "2022",
       "detailsAt": "2026-12-01T17:11:08.936Z"
+    },
+    {
+      "id": "5db72867-df3c-44f7-a931-c64034ce9f71",
+      "title": "Chetan bhagat 400 days",
+      "author": "Bhagat Chetan",
+      "isbn": "9789356291140",
+      "cover": "https://covers.openlibrary.org/b/isbn/9789356291140-M.jpg",
+      "read": false,
+      "addedAt": "2026-12-01T17:11:27.299Z"
     }
   ]
 }
