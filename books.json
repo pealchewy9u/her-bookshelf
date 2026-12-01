@@ -335,6 +335,15 @@
         "Fiction"
       ],
       "detailsAt": "2026-12-01T17:16:30.279Z"
+    },
+    {
+      "id": "7bfd70c5-aa84-4282-a569-b14bf77486a9",
+      "title": "Pride and Prejudice",
+      "author": "Jane Austen",
+      "isbn": "9781915396624",
+      "cover": "",
+      "read": false,
+      "addedAt": "2026-12-01T17:16:59.966Z"
     }
   ]
 }
