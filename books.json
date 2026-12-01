@@ -254,6 +254,15 @@
       "addedAt": "2026-12-01T17:11:27.299Z",
       "published": "2022",
       "detailsAt": "2026-12-01T17:11:28.391Z"
+    },
+    {
+      "id": "6247a7f9-ba13-43cb-aeff-b9ef2542aeee",
+      "title": "Killers of a Certain Age",
+      "author": "Deanna Raybourn",
+      "isbn": "9780593200704",
+      "cover": "https://covers.openlibrary.org/b/id/13982531-M.jpg",
+      "read": false,
+      "addedAt": "2026-12-01T17:11:34.585Z"
     }
   ]
 }
