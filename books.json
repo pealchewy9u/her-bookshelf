@@ -468,6 +468,15 @@
         "Fiction"
       ],
       "detailsAt": "2026-12-01T18:14:44.846Z"
+    },
+    {
+      "id": "866d52fa-ebea-4d5d-9c4a-09b3ec8160e6",
+      "title": "The Outsider",
+      "author": "Stephen King",
+      "isbn": "9781501180989",
+      "cover": "https://covers.openlibrary.org/b/id/15128767-M.jpg",
+      "read": false,
+      "addedAt": "2026-12-01T18:14:56.410Z"
     }
   ]
 }
