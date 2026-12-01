@@ -238,11 +238,12 @@
       "title": "The Girl in Room 105",
       "author": "Chetan Bhagat",
       "isbn": "9789356290969",
-      "cover": "",
+      "cover": "https://covers.openlibrary.org/b/id/9637345-M.jpg",
       "read": false,
       "addedAt": "2026-12-01T17:11:08.421Z",
       "published": "2022",
-      "detailsAt": "2026-12-01T17:11:08.936Z"
+      "detailsAt": "2026-12-01T17:21:13.407Z",
+      "pages": 336
     },
     {
       "id": "6247a7f9-ba13-43cb-aeff-b9ef2542aeee",
