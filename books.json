@@ -636,7 +636,16 @@
       "isbn": "9780593072493",
       "cover": "https://covers.openlibrary.org/b/id/11551291-M.jpg",
       "read": false,
-      "addedAt": "2026-12-01T23:08:20.530Z"
+      "addedAt": "2026-12-01T23:08:20.530Z",
+      "pages": 482,
+      "published": "2013",
+      "publisher": "Random House",
+      "description": "Set in the heart of Europe, 'Inferno' follows renowned Harvard symbologist Robert Langdon as he becomes drawn into a harrowing world centred around one of history's most enduring and mysterious literary masterpieces: Dante's Inferno.",
+      "detailsV": 2,
+      "categories": [
+        "Fiction"
+      ],
+      "detailsAt": "2026-12-01T23:08:20.756Z"
     }
   ]
 }
