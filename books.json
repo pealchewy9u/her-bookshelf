@@ -41,7 +41,13 @@
       "isbn": "9781464249600",
       "cover": "https://books.google.com/books/content?id=Holf0QEACAAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api",
       "read": false,
-      "addedAt": "2026-12-01T16:37:46.410Z"
+      "addedAt": "2026-12-01T16:37:46.410Z",
+      "published": "2026-03-03",
+      "publisher": "Poisoned Pen Press",
+      "categories": [
+        "Fiction"
+      ],
+      "detailsAt": "2026-12-01T16:53:56.656Z"
     },
     {
       "id": "6516fcc1-fc42-4e35-9cdb-5a05c999856a",
@@ -59,7 +65,14 @@
       "isbn": "9798228646087",
       "cover": "https://books.google.com/books/content?id=BvCd0QEACAAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api",
       "read": false,
-      "addedAt": "2026-12-01T16:38:19.279Z"
+      "addedAt": "2026-12-01T16:38:19.279Z",
+      "description": "A #1 NEW YORK TIMES BESTSELLER A USA TODAY BESTSELLER From the author of the multimillion-copy bestselling thriller The Perfect Marriage Till death do us part. Yours. Not Mine. It's been eleven years since high-powered attorney Sarah Morgan defended her husband, Adam, against the charge of murdering his mistress. Sarah has long since moved on, starting a family with her new husband, Bob Miller, and changing careers. Her life is back to being exactly how she always wanted ... or is it? After discovering Bob engaged in a one-night stand, Sarah wastes no time filing for divorce. However, amid their ugly separation, new DNA evidence is uncovered in the case against Adam, forcing the police to reopen the investigation and putting Sarah right back in the spotlight. Everyone wants to know what really happened, most of all former deputy Marcus Hudson, who is hell-bent on finding the truth. But when the woman Bob slept with is reported missing, he and Sarah start to fight dirty, and a high-stakes game of cat and mouse ensues. Filled with page-turning suspense and Jeneva Rose's signature twists and turns, this book will have readers wondering, Can Bob and Sarah achieve the perfect divorce? Or will it be \"till death do us part\"?",
+      "published": "2026-04-21",
+      "publisher": "Blackstone Publishing",
+      "categories": [
+        "Fiction"
+      ],
+      "detailsAt": "2026-12-01T16:53:55.005Z"
     },
     {
       "id": "ec4ba3d5-6ff2-4b4f-ac77-e664957e9a61",
