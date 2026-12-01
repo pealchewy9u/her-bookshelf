@@ -610,6 +610,15 @@
         "Fiction"
       ],
       "detailsAt": "2026-12-01T23:06:35.797Z"
+    },
+    {
+      "id": "9bead150-3e4e-4401-9ae7-4c885c938564",
+      "title": "To Kill a Mockingbird",
+      "author": "",
+      "isbn": "9780060935467",
+      "cover": "https://covers.openlibrary.org/b/id/15153357-M.jpg",
+      "read": false,
+      "addedAt": "2026-12-01T23:06:44.273Z"
     }
   ]
 }
