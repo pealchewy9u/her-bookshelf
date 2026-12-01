@@ -8,6 +8,15 @@
       "cover": "https://books.google.com/books/content?id=KeyzEQAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api",
       "read": false,
       "addedAt": "2026-12-01T16:30:03.865Z"
+    },
+    {
+      "id": "30fe378e-1258-44b9-a975-a2fb80ae35e5",
+      "title": "Fever in the Heartland",
+      "author": "Timothy Egan",
+      "isbn": "9780735225282",
+      "cover": "https://books.google.com/books/content?id=vW_8EAAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api",
+      "read": false,
+      "addedAt": "2026-12-01T16:37:38.526Z"
     }
   ]
 }
