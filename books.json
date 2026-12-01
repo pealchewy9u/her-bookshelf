@@ -44,6 +44,15 @@
       "cover": "https://books.google.com/books/content?id=BvCd0QEACAAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api",
       "read": false,
       "addedAt": "2026-12-01T16:38:19.279Z"
+    },
+    {
+      "id": "ec4ba3d5-6ff2-4b4f-ac77-e664957e9a61",
+      "title": "Life's Too Short",
+      "author": "Abby Jimenez",
+      "isbn": "9781538715666",
+      "cover": "https://covers.openlibrary.org/b/id/10518279-M.jpg",
+      "read": false,
+      "addedAt": "2026-12-01T16:38:27.744Z"
     }
   ]
 }
