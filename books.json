@@ -271,6 +271,15 @@
       "addedAt": "2026-12-01T17:12:44.885Z",
       "published": "2022",
       "detailsAt": "2026-12-01T17:12:45.612Z"
+    },
+    {
+      "id": "ee3b46d5-43a2-4a0e-9b74-5227669f0d0f",
+      "title": "Girl in the Eagle's Talons",
+      "author": "Karin Smirnoff, Sarah Death",
+      "isbn": "9780593536698",
+      "cover": "https://covers.openlibrary.org/b/id/14103634-M.jpg",
+      "read": false,
+      "addedAt": "2026-12-01T17:15:57.195Z"
     }
   ]
 }
