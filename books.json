@@ -419,6 +419,15 @@
         "Fiction"
       ],
       "detailsAt": "2026-12-01T18:14:18.501Z"
+    },
+    {
+      "id": "4587c9d8-5095-4403-896b-16816def1d79",
+      "title": "We Are All Guilty Here",
+      "author": "Karin Slaughter",
+      "isbn": "9780063336780",
+      "cover": "https://books.google.com/books/content?id=RD-l0QEACAAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api",
+      "read": false,
+      "addedAt": "2026-12-01T18:14:26.801Z"
     }
   ]
 }
