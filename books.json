@@ -149,6 +149,15 @@
         "Fiction"
       ],
       "detailsAt": "2026-12-01T17:06:07.726Z"
+    },
+    {
+      "id": "6f54a61a-bfa4-4ed5-a2fe-6985eb65a2e5",
+      "title": "Wreck",
+      "author": "Catherine Newman",
+      "isbn": "9780063453920",
+      "cover": "https://books.google.com/books/content?id=VlxG0QEACAAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api",
+      "read": false,
+      "addedAt": "2026-12-01T17:06:30.098Z"
     }
   ]
 }
