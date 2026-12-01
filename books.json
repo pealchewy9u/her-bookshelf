@@ -592,6 +592,15 @@
         "Young Adult Fiction"
       ],
       "detailsAt": "2026-12-01T23:06:26.745Z"
+    },
+    {
+      "id": "903c79fb-e293-429d-96d6-6c1975c8edbf",
+      "title": "The Daisy Chain Flower Shop",
+      "author": "Laurie Gilmore",
+      "isbn": "9780008761479",
+      "cover": "https://covers.openlibrary.org/b/id/15126521-M.jpg",
+      "read": false,
+      "addedAt": "2026-12-01T23:06:35.263Z"
     }
   ]
 }
