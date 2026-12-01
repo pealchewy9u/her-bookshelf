@@ -614,11 +614,20 @@
     {
       "id": "9bead150-3e4e-4401-9ae7-4c885c938564",
       "title": "To Kill a Mockingbird",
-      "author": "",
+      "author": "Harper Lee",
       "isbn": "9780060935467",
       "cover": "https://covers.openlibrary.org/b/id/15153357-M.jpg",
       "read": false,
-      "addedAt": "2026-12-01T23:06:44.273Z"
+      "addedAt": "2026-12-01T23:06:44.273Z",
+      "pages": 350,
+      "published": "1999-11-03",
+      "publisher": "HarperCollins Christian Publishing",
+      "description": "The explosion of racial hate and violence in a small Alabama town is viewed by a little girl whose father defends a Black man accused of rape",
+      "detailsV": 2,
+      "categories": [
+        "Fiction"
+      ],
+      "detailsAt": "2026-12-01T23:06:44.994Z"
     }
   ]
 }
