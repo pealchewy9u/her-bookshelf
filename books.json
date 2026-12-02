@@ -1109,6 +1109,15 @@
         "Fiction"
       ],
       "detailsAt": "2026-12-02T22:07:43.606Z"
+    },
+    {
+      "id": "973a080d-6f5e-4e7e-b785-a21552abc7f2",
+      "title": "Girl with the Dragon Tattoo",
+      "author": "Stieg Larsson",
+      "isbn": "9780307949486",
+      "cover": "https://books.google.com/books/content?id=p_-MEAAAQBAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api",
+      "read": false,
+      "addedAt": "2026-12-02T22:08:04.530Z"
     }
   ]
 }
