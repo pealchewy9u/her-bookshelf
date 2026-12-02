@@ -903,7 +903,16 @@
       "isbn": "9780593513651",
       "cover": "https://books.google.com/books/content?id=F4nwEQAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api",
       "read": false,
-      "addedAt": "2026-12-02T21:58:10.524Z"
+      "addedAt": "2026-12-02T21:58:10.524Z",
+      "pages": 609,
+      "published": "2026-09-15",
+      "publisher": "Penguin Group",
+      "description": "The masterpiece of Steinbeck’s later years—at once a family saga and a modern retelling of the Book of Genesis—now a Netflix limited series, written and executive produced by Zoe Kazan, starring Florence Pugh In his journal, Nobel Prize winner John Steinbeck called East of Eden “the first book,” and indeed it has the primordial power and simplicity of myth. Set in the rich farmland of California’s Salinas Valley, this sprawling and often brutal novel follows the intertwined destinies of two families—the Trasks and the Hamiltons—whose generations helplessly reenact the fall of Adam and Eve and the poisonous rivalry of Cain and Abel. Here is a work in which Steinbeck created his most mesmerizing characters and explored his most enduring themes: the mystery of identity, the inexplicability of love, and the murderous consequences of love’s absence. Adapted for the 1955 film directed by Elia Kazan introducing James Dean and read by thousands as the book that brought Oprah’s Book Club back, East of Eden has remained a touchstone of American literature for over half a century and will soon be adapted into a Netflix limited series, written and executive produced by Zoe Kazan, starring Florence Pugh.",
+      "detailsV": 2,
+      "categories": [
+        "Fiction"
+      ],
+      "detailsAt": "2026-12-02T21:58:10.843Z"
     }
   ]
 }
