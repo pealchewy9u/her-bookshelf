@@ -825,6 +825,15 @@
         "Fiction"
       ],
       "detailsAt": "2026-12-02T21:51:16.156Z"
+    },
+    {
+      "id": "ce912660-97ca-40c8-aee0-c387af5fc903",
+      "title": "Bech at bay",
+      "author": "John Updike",
+      "isbn": "9780375403682",
+      "cover": "https://covers.openlibrary.org/b/id/225642-M.jpg",
+      "read": false,
+      "addedAt": "2026-12-02T21:51:51.293Z"
     }
   ]
 }
