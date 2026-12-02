@@ -851,7 +851,16 @@
       "isbn": "9780743238090",
       "cover": "https://covers.openlibrary.org/b/id/4693362-M.jpg",
       "read": false,
-      "addedAt": "2026-12-02T21:52:15.415Z"
+      "addedAt": "2026-12-02T21:52:15.415Z",
+      "pages": 387,
+      "published": "2007",
+      "publisher": "Simon and Schuster",
+      "description": "Reclaiming a lost military sword for a Japanese war veteran, Bob Lee Swagger is forced to postpone his retirement when a self-proclaimed samurai brutally murders the veteran's family, a crime Swagger vows to avenge.",
+      "detailsV": 2,
+      "categories": [
+        "Fiction"
+      ],
+      "detailsAt": "2026-12-02T21:52:15.977Z"
     }
   ]
 }
