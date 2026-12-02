@@ -878,6 +878,15 @@
         "Fiction"
       ],
       "detailsAt": "2026-12-02T21:57:47.290Z"
+    },
+    {
+      "id": "e1d6e34f-058f-4573-b98e-1c7db1ccc483",
+      "title": "Bog Queen",
+      "author": "Anna North",
+      "isbn": "9798260200377",
+      "cover": "https://books.google.com/books/content?id=dx-zEQAAQBAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api",
+      "read": false,
+      "addedAt": "2026-12-02T21:57:57.419Z"
     }
   ]
 }
