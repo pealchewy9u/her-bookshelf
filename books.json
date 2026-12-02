@@ -637,15 +637,33 @@
       "cover": "https://covers.openlibrary.org/b/id/11551291-M.jpg",
       "read": false,
       "addedAt": "2026-12-01T23:08:20.530Z",
+      "description": "Set in the heart of Europe, 'Inferno' follows renowned Harvard symbologist Robert Langdon as he becomes drawn into a harrowing world centred around one of history's most enduring and mysterious literary masterpieces: Dante's Inferno.",
       "pages": 482,
       "published": "2013",
       "publisher": "Random House",
-      "description": "Set in the heart of Europe, 'Inferno' follows renowned Harvard symbologist Robert Langdon as he becomes drawn into a harrowing world centred around one of history's most enduring and mysterious literary masterpieces: Dante's Inferno.",
+      "categories": [
+        "Fiction"
+      ],
+      "detailsAt": "2026-12-01T23:08:20.756Z",
+      "detailsV": 2
+    },
+    {
+      "id": "b263196a-fbbf-4b6b-b9e6-c3d274ee9092",
+      "title": "Back when we were grownups",
+      "author": "Anne tyler",
+      "isbn": "",
+      "cover": "https://books.google.com/books/content?id=Ye8QBwAAQBAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api",
+      "read": false,
+      "addedAt": "2026-12-02T21:46:27.489Z",
+      "pages": 286,
+      "published": "2015-05-05",
+      "publisher": "Penguin",
+      "description": "\"Once upon a time, there was a woman who discovered that she had turned into the wrong person.\" So Anne Tyler opens this irresistible new novel. The woman is Rebecca Davitch, a fifty-three-year-old grandmother. Is she an impostor in her own life? she asks herself. Is it indeed her own life? Or is it someone else’s? On the surface, Beck, as she is known to the Davitch clan, is outgoing, joyous, a natural celebrator. Giving parties is, after all, her vocation—something she slipped into even before finishing college, when Joe Davitch spotted her at an engagement party in his family’s crumbling nineteenth-century Baltimore row house, where giving parties was the family business. What caught his fancy was that she seemed to be having such a wonderful time. Soon this large-spirited older man, a divorcé with three little girls, swept her into his orbit, and before she knew it she was embracing his extended family plus a child of their own, and hosting endless parties in the ornate, high-ceilinged rooms of The Open Arms. Now, some thirty years later, after presiding over a disastrous family picnic, Rebecca is caught un-awares by the question of who she really is. How she answers it—how she tries to recover her girlhood self, that dignified grownup she had once been—is the story told in this beguiling, funny, and deeply moving novel. As always with Anne Tyler’s novels, once we enter her world it is hard to leave. But in Back When We Were Grownups she so sharpens our perceptions and awakens so many untapped feelings that we come away not only refreshed and delighted, but also infinitely wiser.",
       "detailsV": 2,
       "categories": [
         "Fiction"
       ],
-      "detailsAt": "2026-12-01T23:08:20.756Z"
+      "detailsAt": "2026-12-02T21:46:28.071Z"
     }
   ]
 }
