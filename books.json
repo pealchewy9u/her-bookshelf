@@ -780,7 +780,16 @@
       "isbn": "9780743412285",
       "cover": "https://covers.openlibrary.org/b/id/14651568-M.jpg",
       "read": false,
-      "addedAt": "2026-12-02T21:50:29.206Z"
+      "addedAt": "2026-12-02T21:50:29.206Z",
+      "pages": 420,
+      "published": "2002-02",
+      "publisher": "Simon and Schuster",
+      "description": "A horror story of a children's pet cemetery and another graveyard behind it from which the dead return.",
+      "detailsV": 2,
+      "categories": [
+        "Fiction"
+      ],
+      "detailsAt": "2026-12-02T21:50:29.504Z"
     }
   ]
 }
