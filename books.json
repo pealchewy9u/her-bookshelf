@@ -700,6 +700,15 @@
         "Fiction"
       ],
       "detailsAt": "2026-12-02T21:48:52.269Z"
+    },
+    {
+      "id": "59161ab5-354a-442a-bb42-62ee3208659e",
+      "title": "Lost Symbol",
+      "author": "Dan Brown",
+      "isbn": "9780552161237",
+      "cover": "https://books.google.com/books/content?id=QHsF2134iY0C&printsec=frontcover&img=1&zoom=1&source=gbs_api",
+      "read": false,
+      "addedAt": "2026-12-02T21:49:20.289Z"
     }
   ]
 }
