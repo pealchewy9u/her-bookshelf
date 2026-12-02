@@ -1001,6 +1001,15 @@
         "Fiction"
       ],
       "detailsAt": "2026-12-02T22:03:17.014Z"
+    },
+    {
+      "id": "ca3e7ade-646f-4aa3-a161-2abc3073dabb",
+      "title": "Less Is More",
+      "author": "Domonique Bertolucci",
+      "isbn": "9781743797662",
+      "cover": "https://books.google.com/books/content?id=CAEdzgEACAAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api",
+      "read": false,
+      "addedAt": "2026-12-02T22:03:26.840Z"
     }
   ]
 }
