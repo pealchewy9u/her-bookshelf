@@ -1126,6 +1126,15 @@
         "Fiction"
       ],
       "detailsAt": "2026-12-02T22:08:05.057Z"
+    },
+    {
+      "id": "6b82ee13-0396-4bc7-bd2e-5e0aacd35d40",
+      "title": "The Sign",
+      "author": "Raymond Khoury",
+      "isbn": "9780451228208",
+      "cover": "https://covers.openlibrary.org/b/id/6298852-M.jpg",
+      "read": false,
+      "addedAt": "2026-12-02T22:08:32.814Z"
     }
   ]
 }
