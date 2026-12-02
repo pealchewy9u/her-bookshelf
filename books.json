@@ -708,7 +708,16 @@
       "isbn": "9780552161237",
       "cover": "https://books.google.com/books/content?id=QHsF2134iY0C&printsec=frontcover&img=1&zoom=1&source=gbs_api",
       "read": false,
-      "addedAt": "2026-12-02T21:49:20.289Z"
+      "addedAt": "2026-12-02T21:49:20.289Z",
+      "pages": 690,
+      "published": "2010",
+      "publisher": "Random House",
+      "description": "Symbologist Robert Langdon returns in this new thriller follow-up to The Da Vinci Code.",
+      "detailsV": 2,
+      "categories": [
+        "Fiction"
+      ],
+      "detailsAt": "2026-12-02T21:49:20.585Z"
     }
   ]
 }
