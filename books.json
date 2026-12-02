@@ -843,6 +843,15 @@
         "Fiction"
       ],
       "detailsAt": "2026-12-02T21:51:52.310Z"
+    },
+    {
+      "id": "bdda11c9-bc65-4303-9b01-589c49aae592",
+      "title": "The 47th samurai",
+      "author": "Stephen Hunter",
+      "isbn": "9780743238090",
+      "cover": "https://covers.openlibrary.org/b/id/4693362-M.jpg",
+      "read": false,
+      "addedAt": "2026-12-02T21:52:15.415Z"
     }
   ]
 }
