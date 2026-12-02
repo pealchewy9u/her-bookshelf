@@ -1134,7 +1134,16 @@
       "isbn": "9780451228208",
       "cover": "https://covers.openlibrary.org/b/id/6298852-M.jpg",
       "read": false,
-      "addedAt": "2026-12-02T22:08:32.814Z"
+      "addedAt": "2026-12-02T22:08:32.814Z",
+      "pages": 565,
+      "published": "2010",
+      "publisher": "Berkley",
+      "description": "When a scientific expedition is swallowed up by a shimmering sphere of light during a live CNN report, a devastated viewer in a dusty Egyptian bar recognizes the phenomenon, which is declared by some as proof of God's existence. By the author of The Last Templar. Reprint. A best-selling book.",
+      "detailsV": 2,
+      "categories": [
+        "Fiction"
+      ],
+      "detailsAt": "2026-12-02T22:08:33.175Z"
     }
   ]
 }
