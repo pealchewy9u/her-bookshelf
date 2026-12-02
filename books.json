@@ -992,15 +992,15 @@
       "cover": "https://covers.openlibrary.org/b/id/14605482-M.jpg",
       "read": false,
       "addedAt": "2026-12-02T22:03:16.401Z",
+      "description": "As war grows more deadly, Violet Sorrengail joins the elite Navarre: the dragon riders. But she'll need to keep her wits because once you enter the Basgiath War College, there are only two ways out: graduate or die.",
       "pages": 517,
       "published": "2023-05-02",
       "publisher": "Entangled: Red Tower Books",
-      "description": "As war grows more deadly, Violet Sorrengail joins the elite Navarre: the dragon riders. But she'll need to keep her wits because once you enter the Basgiath War College, there are only two ways out: graduate or die.",
-      "detailsV": 2,
       "categories": [
         "Fiction"
       ],
-      "detailsAt": "2026-12-02T22:03:17.014Z"
+      "detailsAt": "2026-12-02T22:03:17.014Z",
+      "detailsV": 2
     },
     {
       "id": "ca3e7ade-646f-4aa3-a161-2abc3073dabb",
@@ -1010,15 +1010,24 @@
       "cover": "https://books.google.com/books/content?id=CAEdzgEACAAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api",
       "read": false,
       "addedAt": "2026-12-02T22:03:26.840Z",
+      "description": "A collection of inspirational messages and ideas that will encourage you to find happiness in living a little more simply.",
       "pages": 224,
       "published": "2021-07-28",
       "publisher": "Hardie Grant Books",
-      "description": "A collection of inspirational messages and ideas that will encourage you to find happiness in living a little more simply.",
-      "detailsV": 2,
       "categories": [
         "Body, Mind & Spirit"
       ],
-      "detailsAt": "2026-12-02T22:03:27.107Z"
+      "detailsAt": "2026-12-02T22:03:27.107Z",
+      "detailsV": 2
+    },
+    {
+      "id": "17402a45-e984-405d-93d3-467f2c5c63ce",
+      "title": "The Subtle Art of Not Giving a F*ck",
+      "author": "Mark Manson",
+      "isbn": "9780062641540",
+      "cover": "https://covers.openlibrary.org/b/id/12832228-M.jpg",
+      "read": false,
+      "addedAt": "2026-12-02T22:05:34.279Z"
     }
   ]
 }
