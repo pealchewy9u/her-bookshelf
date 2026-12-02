@@ -718,6 +718,15 @@
         "Fiction"
       ],
       "detailsAt": "2026-12-02T21:49:20.585Z"
+    },
+    {
+      "id": "13747905-d8b4-4e40-89a4-846bfc2a7058",
+      "title": "Mr. Mercedes",
+      "author": "Stephen King",
+      "isbn": "9781501125607",
+      "cover": "https://covers.openlibrary.org/b/id/15254472-M.jpg",
+      "read": false,
+      "addedAt": "2026-12-02T21:49:34.202Z"
     }
   ]
 }
