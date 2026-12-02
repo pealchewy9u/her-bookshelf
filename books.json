@@ -1037,6 +1037,15 @@
         "Self-Help"
       ],
       "detailsAt": "2026-12-02T22:05:34.657Z"
+    },
+    {
+      "id": "e2be1a3c-f3a0-4494-a951-25f393f8f3cc",
+      "title": "Sapiens: A Brief History of Humankind",
+      "author": "Yuval Noah Harari",
+      "isbn": "9780062316110",
+      "cover": "https://covers.openlibrary.org/b/id/8315361-M.jpg",
+      "read": false,
+      "addedAt": "2026-12-02T22:05:41.717Z"
     }
   ]
 }
