@@ -772,6 +772,15 @@
         "Businesswomen"
       ],
       "detailsAt": "2026-12-02T21:50:10.149Z"
+    },
+    {
+      "id": "840595c0-aa4f-4941-adcf-589aafe13ece",
+      "title": "Pet Sematary",
+      "author": "Stephen King",
+      "isbn": "9780743412285",
+      "cover": "https://covers.openlibrary.org/b/id/14651568-M.jpg",
+      "read": false,
+      "addedAt": "2026-12-02T21:50:29.206Z"
     }
   ]
 }
