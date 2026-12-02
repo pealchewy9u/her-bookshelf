@@ -1234,6 +1234,15 @@
         "Fiction"
       ],
       "detailsAt": "2026-12-02T22:11:14.759Z"
+    },
+    {
+      "id": "3790aecd-a0cb-46e7-ae38-47c5cc3e9eec",
+      "title": "Whistler",
+      "author": "Ann Patchett",
+      "isbn": "9780063511637",
+      "cover": "https://covers.openlibrary.org/b/id/15230760-M.jpg",
+      "read": false,
+      "addedAt": "2026-12-02T22:11:32.410Z"
     }
   ]
 }
