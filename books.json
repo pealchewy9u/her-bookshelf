@@ -808,6 +808,23 @@
         "Fiction"
       ],
       "detailsAt": "2026-12-02T21:50:53.997Z"
+    },
+    {
+      "id": "7576f67f-e33c-4b76-95e5-06781388aa0a",
+      "title": "In Her Shoes MovieTie-in",
+      "author": "Jennifer Weiner",
+      "isbn": "9780743267113",
+      "cover": "https://covers.openlibrary.org/b/id/474541-M.jpg",
+      "read": false,
+      "addedAt": "2026-12-02T21:51:15.942Z",
+      "pages": 468,
+      "published": "2005",
+      "description": "Twenty-eight-year-old Maggie Feller, who goes from job to job on the fringes of show business, and her older sister Rose, a lawyer, have had no contact with their grandmother, Ella, since their mother's death years ago, but all three need to find each other to reach happiness.",
+      "detailsV": 2,
+      "categories": [
+        "Fiction"
+      ],
+      "detailsAt": "2026-12-02T21:51:16.156Z"
     }
   ]
 }
