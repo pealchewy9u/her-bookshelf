@@ -991,7 +991,16 @@
       "isbn": "9781649374042",
       "cover": "https://covers.openlibrary.org/b/id/14605482-M.jpg",
       "read": false,
-      "addedAt": "2026-12-02T22:03:16.401Z"
+      "addedAt": "2026-12-02T22:03:16.401Z",
+      "pages": 517,
+      "published": "2023-05-02",
+      "publisher": "Entangled: Red Tower Books",
+      "description": "As war grows more deadly, Violet Sorrengail joins the elite Navarre: the dragon riders. But she'll need to keep her wits because once you enter the Basgiath War College, there are only two ways out: graduate or die.",
+      "detailsV": 2,
+      "categories": [
+        "Fiction"
+      ],
+      "detailsAt": "2026-12-02T22:03:17.014Z"
     }
   ]
 }
