@@ -1162,6 +1162,15 @@
         "Fiction"
       ],
       "detailsAt": "2026-12-02T22:09:38.453Z"
+    },
+    {
+      "id": "30d44167-2869-4cd1-9e6c-2487cc4656ea",
+      "title": "The Kite Runner",
+      "author": "Khaled Hosseini",
+      "isbn": "9781594481772",
+      "cover": "https://covers.openlibrary.org/b/id/9248242-M.jpg",
+      "read": false,
+      "addedAt": "2026-12-02T22:10:06.187Z"
     }
   ]
 }
