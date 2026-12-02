@@ -895,6 +895,15 @@
         "Fiction"
       ],
       "detailsAt": "2026-12-02T21:57:57.841Z"
+    },
+    {
+      "id": "831bbde4-1083-44b9-9bee-5a347c72de9f",
+      "title": "East of Eden (Netflix Tie-In)",
+      "author": "John Steinbeck",
+      "isbn": "9780593513651",
+      "cover": "https://books.google.com/books/content?id=F4nwEQAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api",
+      "read": false,
+      "addedAt": "2026-12-02T21:58:10.524Z"
     }
   ]
 }
