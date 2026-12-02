@@ -790,6 +790,15 @@
         "Fiction"
       ],
       "detailsAt": "2026-12-02T21:50:29.504Z"
+    },
+    {
+      "id": "7fe2d6d4-b769-4772-a437-2885d8cc4cb9",
+      "title": "The Cipher",
+      "author": "Isabella Maldonado",
+      "isbn": "9781542022477",
+      "cover": "https://covers.openlibrary.org/b/id/13028848-M.jpg",
+      "read": false,
+      "addedAt": "2026-12-02T21:50:53.479Z"
     }
   ]
 }
