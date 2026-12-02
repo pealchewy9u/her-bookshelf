@@ -1198,6 +1198,15 @@
         "Fiction"
       ],
       "detailsAt": "2026-12-02T22:10:19.339Z"
+    },
+    {
+      "id": "b0887c6b-1de8-43f3-b3b3-e5531987721a",
+      "title": "And the mountains echoed",
+      "author": "Khaled Hosseini",
+      "isbn": "9781594631764",
+      "cover": "https://covers.openlibrary.org/b/id/7258558-M.jpg",
+      "read": false,
+      "addedAt": "2026-12-02T22:10:50.542Z"
     }
   ]
 }
