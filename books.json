@@ -1009,7 +1009,16 @@
       "isbn": "9781743797662",
       "cover": "https://books.google.com/books/content?id=CAEdzgEACAAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api",
       "read": false,
-      "addedAt": "2026-12-02T22:03:26.840Z"
+      "addedAt": "2026-12-02T22:03:26.840Z",
+      "pages": 224,
+      "published": "2021-07-28",
+      "publisher": "Hardie Grant Books",
+      "description": "A collection of inspirational messages and ideas that will encourage you to find happiness in living a little more simply.",
+      "detailsV": 2,
+      "categories": [
+        "Body, Mind & Spirit"
+      ],
+      "detailsAt": "2026-12-02T22:03:27.107Z"
     }
   ]
 }
