@@ -833,7 +833,16 @@
       "isbn": "9780375403682",
       "cover": "https://covers.openlibrary.org/b/id/225642-M.jpg",
       "read": false,
-      "addedAt": "2026-12-02T21:51:51.293Z"
+      "addedAt": "2026-12-02T21:51:51.293Z",
+      "pages": 264,
+      "published": "1998",
+      "publisher": "Knopf Publishing Group",
+      "description": "Short stories featuring the character Bech.",
+      "detailsV": 2,
+      "categories": [
+        "Fiction"
+      ],
+      "detailsAt": "2026-12-02T21:51:52.310Z"
     }
   ]
 }
