@@ -913,6 +913,15 @@
         "Fiction"
       ],
       "detailsAt": "2026-12-02T21:58:10.843Z"
+    },
+    {
+      "id": "8d29d9be-973c-4aba-809b-14704562a58f",
+      "title": "The Women",
+      "author": "Kristin Hannah",
+      "isbn": "9781250178640",
+      "cover": "https://books.google.com/books/content?id=OZeiEQAAQBAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api",
+      "read": false,
+      "addedAt": "2026-12-02T21:58:24.174Z"
     }
   ]
 }
