@@ -947,6 +947,15 @@
         "Fiction"
       ],
       "detailsAt": "2026-12-02T21:58:34.646Z"
+    },
+    {
+      "id": "62fcfa89-4422-459b-92b2-449fc3b4ff24",
+      "title": "Sense and Sensibility",
+      "author": "Jane Austen",
+      "isbn": "9780593995686",
+      "cover": "https://books.google.com/books/content?id=A97wEQAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api",
+      "read": false,
+      "addedAt": "2026-12-02T21:58:48.525Z"
     }
   ]
 }
