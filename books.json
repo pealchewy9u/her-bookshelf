@@ -736,6 +736,15 @@
         "Fiction"
       ],
       "detailsAt": "2026-12-02T21:49:34.875Z"
+    },
+    {
+      "id": "0ef5ac3a-512f-4e46-aed8-fdad70b1e301",
+      "title": "Counting Miracles",
+      "author": "Nicholas Sparks",
+      "isbn": "9780593449592",
+      "cover": "https://covers.openlibrary.org/b/id/14822213-M.jpg",
+      "read": false,
+      "addedAt": "2026-12-02T21:49:55.170Z"
     }
   ]
 }
