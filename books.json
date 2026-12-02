@@ -1055,6 +1055,24 @@
         "Science"
       ],
       "detailsAt": "2026-12-02T22:05:42.004Z"
+    },
+    {
+      "id": "c53fe525-add3-459a-b019-2d8c3491f1ee",
+      "title": "The Shining",
+      "author": "Stephen King",
+      "isbn": "9780345806789",
+      "cover": "https://covers.openlibrary.org/b/id/9271453-M.jpg",
+      "read": false,
+      "addedAt": "2026-12-02T22:06:26.868Z",
+      "pages": 593,
+      "published": "2013-08-27",
+      "publisher": "Vintage",
+      "description": "#1 NEW YORK TIMES BESTSELLER • In this tour de force from the undisputed King of Horror, a young family confronts an unspeakable evil in the harsh isolation of winter in the Rocky Mountains. “An undisputed master of suspense and terror.” —The Washington Post Jack Torrance’s new job at the Overlook Hotel is the perfect chance for a fresh start. As the off-season caretaker at the atmospheric old hotel, he’ll have plenty of time to spend reconnecting with his family and working on his writing. But when the oppressive winter weather sets in, the idyllic location feels ever more remote . . . and more sinister. As strange and terrible forces gather around the Overlook, the only one to notice is the uniquely gifted five-year-old Danny Torrance—yet the true horror lurking within its walls is beyond human comprehension.",
+      "detailsV": 2,
+      "categories": [
+        "Fiction"
+      ],
+      "detailsAt": "2026-12-02T22:06:27.154Z"
     }
   ]
 }
