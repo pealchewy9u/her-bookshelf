@@ -1180,6 +1180,15 @@
         "Fiction"
       ],
       "detailsAt": "2026-12-02T22:10:06.509Z"
+    },
+    {
+      "id": "867b6339-91ad-417d-99b5-f16d6819c2e5",
+      "title": "When life gives you lululemons",
+      "author": "Lauren Weisberger",
+      "isbn": "9781476778457",
+      "cover": "https://books.google.com/books/content?id=aI2RDwAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api",
+      "read": false,
+      "addedAt": "2026-12-02T22:10:19.004Z"
     }
   ]
 }
