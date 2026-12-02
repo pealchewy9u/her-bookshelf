@@ -938,7 +938,15 @@
       "isbn": "9780063399853",
       "cover": "https://books.google.com/books/content?id=y0LX0QEACAAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api",
       "read": false,
-      "addedAt": "2026-12-02T21:58:34.246Z"
+      "addedAt": "2026-12-02T21:58:34.246Z",
+      "published": "2026-10-20",
+      "publisher": "Mariner Books",
+      "description": "A collection of the year's best short stories, selected by Pulitzer Prize winner and New York Times bestseller Viet Thanh Nguyen, author of The Sympathizer. The Best American series, launched in 1915, is the premier annual showcase for the country's finest short fiction and nonfiction, and it is the most respected--and most popular--of its kind. Viet Thanh Nguyen--Pulitzer Prize winner and New York Times bestselling author of The Sympathizer--selects twenty stories out of thousands that represent the best examples of the form published this year.",
+      "detailsV": 2,
+      "categories": [
+        "Fiction"
+      ],
+      "detailsAt": "2026-12-02T21:58:34.646Z"
     }
   ]
 }
