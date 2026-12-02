@@ -930,6 +930,15 @@
         "Fiction"
       ],
       "detailsAt": "2026-12-02T21:58:24.633Z"
+    },
+    {
+      "id": "d293d088-3832-41f7-9a76-00a2bf6b04b5",
+      "title": "The Best American Short Stories 2026",
+      "author": "Viet Thanh Nguyen, Nicole A. Lamy",
+      "isbn": "9780063399853",
+      "cover": "https://books.google.com/books/content?id=y0LX0QEACAAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api",
+      "read": false,
+      "addedAt": "2026-12-02T21:58:34.246Z"
     }
   ]
 }
