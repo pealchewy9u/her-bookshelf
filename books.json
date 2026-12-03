@@ -1260,15 +1260,24 @@
       "cover": "https://books.google.com/books/content?id=JlSNDQAAQBAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api",
       "read": false,
       "addedAt": "2026-12-03T04:35:48.220Z",
-      "detailsAt": "2026-12-03T04:37:02.700Z",
-      "detailsV": 2,
+      "description": "#1 NEW YORK TIMES BESTSELLER • THE BOOK BEHIND THE FIFTH SEASON OF THE ACCLAIMED HBO SERIES GAME OF THRONES NAMED ONE OF PASTE’S BEST FANTASY BOOKS OF THE DECADE Here is the fifth book in the landmark series that has redefined imaginative fiction and become a modern masterpiece. A DANCE WITH DRAGONS In the aftermath of a colossal battle, Daenerys Targaryen rules with her three dragons as queen of a city built on dust and death. But Daenerys has thousands of enemies, and many have set out to find her. Fleeing from Westeros with a price on his head, Tyrion Lannister, too, is making his way east—with new allies who may not be the ragtag band they seem. And in the frozen north, Jon Snow confronts creatures from beyond the Wall of ice and stone, and powerful foes from within the Night’s Watch. In a time of rising restlessness, the tides of destiny and politics lead a grand cast of outlaws and priests, soldiers and skin-changers, nobles and slaves, to the greatest dance of all. A GAME OF THRONES • A CLASH OF KINGS • A STORM OF SWORDS • A FEAST FOR CROWS • A DANCE WITH DRAGONS",
       "pages": 1153,
       "published": "2013-10-29",
       "publisher": "Random House Worlds",
-      "description": "#1 NEW YORK TIMES BESTSELLER • THE BOOK BEHIND THE FIFTH SEASON OF THE ACCLAIMED HBO SERIES GAME OF THRONES NAMED ONE OF PASTE’S BEST FANTASY BOOKS OF THE DECADE Here is the fifth book in the landmark series that has redefined imaginative fiction and become a modern masterpiece. A DANCE WITH DRAGONS In the aftermath of a colossal battle, Daenerys Targaryen rules with her three dragons as queen of a city built on dust and death. But Daenerys has thousands of enemies, and many have set out to find her. Fleeing from Westeros with a price on his head, Tyrion Lannister, too, is making his way east—with new allies who may not be the ragtag band they seem. And in the frozen north, Jon Snow confronts creatures from beyond the Wall of ice and stone, and powerful foes from within the Night’s Watch. In a time of rising restlessness, the tides of destiny and politics lead a grand cast of outlaws and priests, soldiers and skin-changers, nobles and slaves, to the greatest dance of all. A GAME OF THRONES • A CLASH OF KINGS • A STORM OF SWORDS • A FEAST FOR CROWS • A DANCE WITH DRAGONS",
       "categories": [
         "Fiction"
-      ]
+      ],
+      "detailsAt": "2026-12-03T04:37:02.700Z",
+      "detailsV": 2
+    },
+    {
+      "id": "2ef7921d-9066-4d93-b362-a0c14e147b3a",
+      "title": "A Game of Thrones",
+      "author": "George R. R. Martin",
+      "isbn": "",
+      "cover": "",
+      "read": false,
+      "addedAt": "2026-12-03T04:37:47.323Z"
     }
   ]
 }
