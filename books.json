@@ -1254,14 +1254,14 @@
     },
     {
       "id": "d4af7f80-c641-40a8-a767-9653a7050bc4",
-      "title": "Dance by dragons",
-      "author": "George R.R Martin",
+      "title": "A Dance With Dragons",
+      "author": "George R. R. Martin",
       "isbn": "",
       "cover": "",
       "read": false,
       "addedAt": "2026-12-03T04:35:48.220Z",
-      "detailsV": 2,
-      "detailsAt": "2026-12-03T04:35:50.218Z"
+      "detailsAt": "2026-12-03T04:35:50.218Z",
+      "detailsV": 2
     }
   ]
 }
