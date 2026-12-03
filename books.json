@@ -1305,6 +1305,15 @@
         "Fiction"
       ],
       "detailsAt": "2026-12-03T04:38:09.551Z"
+    },
+    {
+      "id": "508fea13-0d2a-423a-aef2-f9d07d12c4fb",
+      "title": "A Storm of Swords",
+      "author": "George R. R. Martin",
+      "isbn": "",
+      "cover": "",
+      "read": false,
+      "addedAt": "2026-12-03T04:38:38.714Z"
     }
   ]
 }
