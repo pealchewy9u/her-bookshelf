@@ -527,7 +527,7 @@
       "author": "Markus Zusak",
       "isbn": "9781862302914",
       "cover": "https://covers.openlibrary.org/b/id/15266745-M.jpg",
-      "read": false,
+      "read": true,
       "addedAt": "2026-12-01T23:05:19.872Z",
       "description": "YA. Adventure. It is 1939. Nazi Germany. The country is holding its breath. Death has never been busier, and will become busier still. By her brother's graveside, Liesel's life is changed when she picks up a single object, partially hidden in the snow. So begins a love affair with books and words, as Liesel, with the help of her foster father, learns to read.",
       "pages": 594,
@@ -1296,15 +1296,15 @@
       "cover": "https://books.google.com/books/content?id=vbeWDwAAQBAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api",
       "read": false,
       "addedAt": "2026-12-03T04:38:09.233Z",
+      "description": "THE BOOK BEHIND THE SECOND SEASON OF GAME OF THRONES, AN ORIGINAL SERIES NOW ON HBO. Here is the second book in the landmark series that has redefined imaginative fiction and become a modern masterpiece. A CLASH OF KINGS A comet the color of blood and flame cuts across the sky. And from the ancient citadel of Dragonstone to the forbidding shores of Winterfell, chaos reigns. Six factions struggle for control of a divided land and the Iron Throne of the Seven Kingdoms, preparing to stake their claims through tempest, turmoil, and war. It is a tale in which brother plots against brother and the dead rise to walk in the night. Here a princess masquerades as an orphan boy; a knight of the mind prepares a poison for a treacherous sorceress; and wild men descend from the Mountains of the Moon to ravage the countryside. Against a backdrop of incest and fratricide, alchemy and murder, victory may go to the men and women possessed of the coldest steel . . . and the coldest hearts. For when kings clash, the whole land trembles. A GAME OF THRONES • A CLASH OF KINGS • A STORM OF SWORDS • A FEAST FOR CROWS • A DANCE WITH DRAGONS",
       "pages": 786,
       "published": "2012-03-06",
       "publisher": "Bantam",
-      "description": "THE BOOK BEHIND THE SECOND SEASON OF GAME OF THRONES, AN ORIGINAL SERIES NOW ON HBO. Here is the second book in the landmark series that has redefined imaginative fiction and become a modern masterpiece. A CLASH OF KINGS A comet the color of blood and flame cuts across the sky. And from the ancient citadel of Dragonstone to the forbidding shores of Winterfell, chaos reigns. Six factions struggle for control of a divided land and the Iron Throne of the Seven Kingdoms, preparing to stake their claims through tempest, turmoil, and war. It is a tale in which brother plots against brother and the dead rise to walk in the night. Here a princess masquerades as an orphan boy; a knight of the mind prepares a poison for a treacherous sorceress; and wild men descend from the Mountains of the Moon to ravage the countryside. Against a backdrop of incest and fratricide, alchemy and murder, victory may go to the men and women possessed of the coldest steel . . . and the coldest hearts. For when kings clash, the whole land trembles. A GAME OF THRONES • A CLASH OF KINGS • A STORM OF SWORDS • A FEAST FOR CROWS • A DANCE WITH DRAGONS",
-      "detailsV": 2,
       "categories": [
         "Fiction"
       ],
-      "detailsAt": "2026-12-03T04:38:09.551Z"
+      "detailsAt": "2026-12-03T04:38:09.551Z",
+      "detailsV": 2
     },
     {
       "id": "508fea13-0d2a-423a-aef2-f9d07d12c4fb",
@@ -1314,15 +1314,15 @@
       "cover": "https://books.google.com/books/content?id=bjn_DwAAQBAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api",
       "read": false,
       "addedAt": "2026-12-03T04:38:38.714Z",
+      "description": "THE BOOK BEHIND THE THIRD SEASON OF GAME OF THRONES, AN ORIGINAL SERIES NOW ON HBO. Here is the third book in the landmark series that has redefined imaginative fiction and become a modern masterpiece. A STORM OF SWORDS Of the five contenders for power, one is dead, another in disfavor, and still the wars rage. Joffrey sits on the Iron Throne, the uneasy ruler of the Seven Kingdoms. His most bitter rival, Lord Stannis, stands defeated and disgraced, victim of the sorceress who holds him in her thrall. Young Robb still rules the North from the fortress of Riverrun. Meanwhile, making her way across a blood-drenched continent is the exiled queen, Daenerys, mistress of the only three dragons left in the world. As opposing forces maneuver for the final showdown, an army of barbaric wildlings arrives from the outermost limits of civilization, accompanied by a supernatural army of the living dead. As the future of the land hangs in the balance, no one will rest until the Seven Kingdoms have exploded in a veritable storm of swords. . . . A GAME OF THRONES • A CLASH OF KINGS • A STORM OF SWORDS • A FEAST FOR CROWS • A DANCE WITH DRAGONS",
       "pages": 994,
       "published": "2000-10-31",
       "publisher": "Bantam",
-      "description": "THE BOOK BEHIND THE THIRD SEASON OF GAME OF THRONES, AN ORIGINAL SERIES NOW ON HBO. Here is the third book in the landmark series that has redefined imaginative fiction and become a modern masterpiece. A STORM OF SWORDS Of the five contenders for power, one is dead, another in disfavor, and still the wars rage. Joffrey sits on the Iron Throne, the uneasy ruler of the Seven Kingdoms. His most bitter rival, Lord Stannis, stands defeated and disgraced, victim of the sorceress who holds him in her thrall. Young Robb still rules the North from the fortress of Riverrun. Meanwhile, making her way across a blood-drenched continent is the exiled queen, Daenerys, mistress of the only three dragons left in the world. As opposing forces maneuver for the final showdown, an army of barbaric wildlings arrives from the outermost limits of civilization, accompanied by a supernatural army of the living dead. As the future of the land hangs in the balance, no one will rest until the Seven Kingdoms have exploded in a veritable storm of swords. . . . A GAME OF THRONES • A CLASH OF KINGS • A STORM OF SWORDS • A FEAST FOR CROWS • A DANCE WITH DRAGONS",
-      "detailsV": 2,
       "categories": [
         "Fiction"
       ],
-      "detailsAt": "2026-12-03T04:38:39.126Z"
+      "detailsAt": "2026-12-03T04:38:39.126Z",
+      "detailsV": 2
     },
     {
       "id": "3d7d7909-0335-4c16-b0a0-73bcc6854dbe",
@@ -1332,15 +1332,15 @@
       "cover": "https://books.google.com/books/content?id=m8oQhyFrSQsC&printsec=frontcover&img=1&zoom=1&source=gbs_api",
       "read": false,
       "addedAt": "2026-12-03T04:39:07.750Z",
+      "description": "THE BOOK BEHIND THE FOURTH SEASON OF GAME OF THRONES, AN ORIGINAL SERIES NOW ON HBO. Here is the fourth book in the landmark series that has redefined imaginative fiction and become a modern masterpiece. A FEAST FOR CROWS After centuries of bitter strife, the seven powers dividing the land have beaten one another into an uneasy truce. But it’s not long before the survivors, outlaws, renegades, and carrion eaters of the Seven Kingdoms gather. Now, as the human crows assemble over a banquet of ashes, daring new plots and dangerous new alliances are formed while surprising faces—some familiar, others only just appearing—emerge from an ominous twilight of past struggles and chaos to take up the challenges of the terrible times ahead. Nobles and commoners, soldiers and sorcerers, assassins and sages, are coming together to stake their fortunes . . . and their lives. For at a feast for crows, many are the guests—but only a few are the survivors. A GAME OF THRONES • A CLASH OF KINGS • A STORM OF SWORDS • A FEAST FOR CROWS • A DANCE WITH DRAGONS",
       "pages": 785,
       "published": "2007-10-30",
       "publisher": "Random House Worlds",
-      "description": "THE BOOK BEHIND THE FOURTH SEASON OF GAME OF THRONES, AN ORIGINAL SERIES NOW ON HBO. Here is the fourth book in the landmark series that has redefined imaginative fiction and become a modern masterpiece. A FEAST FOR CROWS After centuries of bitter strife, the seven powers dividing the land have beaten one another into an uneasy truce. But it’s not long before the survivors, outlaws, renegades, and carrion eaters of the Seven Kingdoms gather. Now, as the human crows assemble over a banquet of ashes, daring new plots and dangerous new alliances are formed while surprising faces—some familiar, others only just appearing—emerge from an ominous twilight of past struggles and chaos to take up the challenges of the terrible times ahead. Nobles and commoners, soldiers and sorcerers, assassins and sages, are coming together to stake their fortunes . . . and their lives. For at a feast for crows, many are the guests—but only a few are the survivors. A GAME OF THRONES • A CLASH OF KINGS • A STORM OF SWORDS • A FEAST FOR CROWS • A DANCE WITH DRAGONS",
-      "detailsV": 2,
       "categories": [
         "Fiction"
       ],
-      "detailsAt": "2026-12-03T04:39:08.081Z"
+      "detailsAt": "2026-12-03T04:39:08.081Z",
+      "detailsV": 2
     }
   ]
 }
