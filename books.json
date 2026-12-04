@@ -635,7 +635,7 @@
       "author": "Dan Brown",
       "isbn": "9780593072493",
       "cover": "https://covers.openlibrary.org/b/id/11551291-M.jpg",
-      "read": false,
+      "read": true,
       "addedAt": "2026-12-01T23:08:20.530Z",
       "description": "Set in the heart of Europe, 'Inferno' follows renowned Harvard symbologist Robert Langdon as he becomes drawn into a harrowing world centred around one of history's most enduring and mysterious literary masterpieces: Dante's Inferno.",
       "pages": 482,
