@@ -689,7 +689,7 @@
       "author": "Dan Brown",
       "isbn": "9780552161275",
       "cover": "https://covers.openlibrary.org/b/id/8778035-M.jpg",
-      "read": false,
+      "read": true,
       "addedAt": "2026-12-02T21:48:51.977Z",
       "description": "The record-breaking bestseller A man is murdered in the world's most famous museum. Around his body is a ring of codes, drawn in blood. He died to protect a secret which Robert Langdon must uncover. It will be a race against time to decipher this final message. Can he get there before the killers do?",
       "pages": 76,
