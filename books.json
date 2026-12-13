@@ -1359,6 +1359,15 @@
         "Fiction"
       ],
       "detailsAt": "2026-12-13T01:47:52.318Z"
+    },
+    {
+      "id": "45594fb4-80a3-417b-86a9-350b583298d7",
+      "title": "Onyx Storm",
+      "author": "Rebecca Yarros",
+      "isbn": "9781649377159",
+      "cover": "https://covers.openlibrary.org/b/id/14839882-M.jpg",
+      "read": false,
+      "addedAt": "2026-12-13T01:48:13.061Z"
     }
   ]
 }
