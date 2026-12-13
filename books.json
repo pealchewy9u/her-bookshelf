@@ -1349,7 +1349,16 @@
       "isbn": "9781649374172",
       "cover": "https://covers.openlibrary.org/b/id/15166724-M.jpg",
       "read": false,
-      "addedAt": "2026-12-13T01:47:51.913Z"
+      "addedAt": "2026-12-13T01:47:51.913Z",
+      "pages": 640,
+      "published": "2023-11-07",
+      "publisher": "Entangled: Red Tower Books",
+      "description": "She's survived her first year at Basgiath War College for dragon riders - but the danger's just beginning. 'Iron Flame' is the second entry in the 'Empyrean' series by Rebecca Yarros.",
+      "detailsV": 2,
+      "categories": [
+        "Fiction"
+      ],
+      "detailsAt": "2026-12-13T01:47:52.318Z"
     }
   ]
 }
