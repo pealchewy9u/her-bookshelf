@@ -1341,6 +1341,15 @@
       ],
       "detailsAt": "2026-12-03T04:39:08.081Z",
       "detailsV": 2
+    },
+    {
+      "id": "002dcf35-cae0-44d8-9e2b-374efeba3cb9",
+      "title": "Iron Flame",
+      "author": "Rebecca Yarros",
+      "isbn": "9781649374172",
+      "cover": "https://covers.openlibrary.org/b/id/15166724-M.jpg",
+      "read": false,
+      "addedAt": "2026-12-13T01:47:51.913Z"
     }
   ]
 }
